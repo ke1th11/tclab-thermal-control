@@ -96,7 +96,7 @@ tclab-thermal-control/
 ├── README.md
 ├── setup.m                      # adds folders to the path and loads the parameters
 ├── docs/
-│   ├── Relatorio_TCLab_PT.pdf   # full report (Portuguese)
+│   ├── Relatório_TC.pdf   # full report (Portuguese)
 │   └── Relatorio_TCLab_PT.mlx   # MATLAB Live Script source of the report
 ├── models/                      # Simulink models
 │   ├── 01_open_loop/            # DiagramaDeBlocos.slx (theory), Step_Test.slx (real step test)
