@@ -1,0 +1,19 @@
+# MATLAB / Simulink generated files
+slprj/
+*.slxc
+*.autosave
+*.asv
+*.m~
+*.mexw64
+*.mexa64
+*.mexmaci64
+codegen/
+
+# Simulink backups saved by older/newer releases
+*.slx.r20*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
