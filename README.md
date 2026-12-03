@@ -97,7 +97,7 @@ tclab-thermal-control/
 ├── setup.m                      # adds folders to the path and loads the parameters
 ├── docs/
 │   └── Relatório_TC.pdf   # full report (Portuguese)
-│   ├── models/                      # Simulink models
+├── models/                      # Simulink models
 │   ├── 01_open_loop/            # DiagramaDeBlocos.slx (theory), Step_Test.slx (real step test)
 │   ├── 02_onoff/                # On_Off_Ideal.slx (simulation), On_Off_Control.slx (hardware)
 │   └── 03_pid/                  # arduino_pid.slx (hardware), arduino_pid_10a–10d.slx (scenarios)
