@@ -8,7 +8,7 @@ The project goes from first-principles modelling to experiments on real hardware
 the model is derived from an energy balance, identified from a measured step response,
 used to tune a PID controller (Ziegler–Nichols), and then validated against the physical plant.
 
-> 📄 The full report is written in **Portuguese** ([`docs/Relatorio_TCLab_PT.pdf`](docs/Relatorio_TCLab_PT.pdf)).
+> 📄 The full report is written in **Portuguese** ([`docs/Relatorio_TCLab_PT.pdf`](docs/Relatório_TC.pdf)).
 > This README summarises it in English. Plot labels in the figures below are in Portuguese.
 
 ---
