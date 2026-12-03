@@ -1,4 +1,4 @@
-# Thermal System Modelling and Control — TCLab (MATLAB · Simulink)
+# Thermal System Modelling and Simulation — TCLab (MATLAB · Simulink)
 
 Mathematical modelling, simulation and real-time **On/Off** and **PID** control of a small
 thermal system, the [Temperature Control Lab (TCLab)](https://apmonitor.com/pdc/index.php/Main/ArduinoTemperatureControl):
@@ -8,7 +8,7 @@ The project goes from first-principles modelling to experiments on real hardware
 the model is derived from an energy balance, identified from a measured step response,
 used to tune a PID controller (Ziegler–Nichols), and then validated against the physical plant.
 
-> 📄 The full report is written in **Portuguese** ([`docs/Relatorio_TCLab_PT.pdf`](docs/Relatorio_TCLab_PT.pdf)).
+> 📄 The full report is written in **Portuguese** ([`docs/Relatorio_TCLab_PT.pdf`](docs/Relatório_TC.pdf)).
 > This README summarises it in English. Plot labels in the figures below are in Portuguese.
 
 ---
@@ -96,7 +96,7 @@ tclab-thermal-control/
 ├── README.md
 ├── setup.m                      # adds folders to the path and loads the parameters
 ├── docs/
-│   ├── Relatorio_TCLab_PT.pdf   # full report (Portuguese)
+│   ├── Relatório_TC.pdf   # full report (Portuguese)
 │   └── Relatorio_TCLab_PT.mlx   # MATLAB Live Script source of the report
 ├── models/                      # Simulink models
 │   ├── 01_open_loop/            # DiagramaDeBlocos.slx (theory), Step_Test.slx (real step test)
@@ -194,7 +194,7 @@ Move the `Kp`, `Ti` and `Td` sliders and watch the closed-loop response of the i
 - Bruno Sousa
 - Micael Pereira
 
-University project — *[Course name]*, *[University]*, 2026.
+University project — *Teoria de Controlo*, *Universidade do Minho*, 2026.
 
 ## License
 
