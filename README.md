@@ -194,7 +194,7 @@ Move the `Kp`, `Ti` and `Td` sliders and watch the closed-loop response of the i
 - Bruno Sousa
 - Micael Pereira
 
-University project — *[Course name]*, *[University]*, 2026.
+University project — *Teoria de Controlo*, *Universidade do Minho*, 2026.
 
 ## License
 
