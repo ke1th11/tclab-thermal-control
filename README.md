@@ -1,4 +1,4 @@
-# Thermal System Modelling and Control — TCLab (MATLAB · Simulink)
+# Thermal System Modelling and Simulation — TCLab (MATLAB · Simulink)
 
 Mathematical modelling, simulation and real-time **On/Off** and **PID** control of a small
 thermal system, the [Temperature Control Lab (TCLab)](https://apmonitor.com/pdc/index.php/Main/ArduinoTemperatureControl):
